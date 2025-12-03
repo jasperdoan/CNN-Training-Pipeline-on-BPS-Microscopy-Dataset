@@ -1,0 +1,9 @@
+numpy
+tifffile
+Pillow
+torch
+torchvision
+matplotlib
+scikit-learn
+seaborn
+tqdm
